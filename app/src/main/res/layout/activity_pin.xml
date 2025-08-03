@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".cashier.phone.activity.PINActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tbPIN"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimaryDark"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="@style/AppTheme.AppBarOverlay"
+        app:popupTheme="@style/AppTheme.PopupOverlay"
+        app:title="Enter PIN"
+        app:titleMarginStart="40dp"
+        app:titleTextColor="@color/colorWhite"
+        app:logo="@drawable/ic_arrow_back"/>
+
+    <EditText
+        android:id="@+id/etPIN"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:ems="10"
+        android:focusableInTouchMode="false"
+        android:hint="Enter PIN"
+        android:inputType="textPassword"
+        android:singleLine="true"
+        android:textAlignment="center"
+        android:textSize="24sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.80"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.25"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPIN1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="1"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="2"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="3"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.25"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPIN4"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="4"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN5"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="5"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="6"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.25"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPIN7"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="7"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN8"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="8"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN9"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="9"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.25"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPIN10"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="C"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN11"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="0"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/btnPIN12"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:background="@drawable/button_openorder"
+                android:text="Enter"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="24sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>

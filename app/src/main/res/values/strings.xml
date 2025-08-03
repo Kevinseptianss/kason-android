@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">KASON POS</string>
+    <string name="app_name1" translatable="false">KASON</string>
+    <string name="app_name2" translatable="false">POS</string>
+    <string name="title_activity_navigation" translatable="false">NavigationActivity</string>
+    <string name="navigation_drawer_open" translatable="false">Open navigation drawer</string>
+    <string name="navigation_drawer_close" translatable="false">Close navigation drawer</string>
+    <string name="nav_header_title" translatable="false">KASON POS</string>
+    <string name="nav_header_subtitle" translatable="false">KASON POS</string>
+    <string name="nav_header_desc" translatable="false">Navigation header</string>
+    <string name="action_settings" translatable="false">Settings</string>
+
+    <string name="menu_home" translatable="false">Home</string>
+    <string name="menu_gallery" translatable="false">Gallery</string>
+    <string name="menu_slideshow" translatable="false">Slideshow</string>
+    <string name="menu_tools" translatable="false">Tools</string>
+    <string name="menu_share" translatable="false">Share</string>
+    <string name="menu_send" translatable="false">Send</string>
+
+    <bool name="isTablet">false</bool>
+
+    <string-array name="choice_period">
+        <item>Dialy</item>
+        <item>Monthly</item>
+        <item>Yearly</item>
+    </string-array>
+
+    <string-array name="user_position">
+        <item>Cashier</item>
+        <item>AutoPrint</item>
+    </string-array>
+
+    <!--Login Page-->
+    <string name="email">E-mail / Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="signup">Do not have an account? Sign up here</string>
+    <string name="language">English</string>
+    <!--Login Page-->
+
+</resources>

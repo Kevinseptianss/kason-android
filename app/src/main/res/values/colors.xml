@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6389df</color>
+    <color name="colorPrimaryDark">#1f2b6c</color>
+    <color name="colorAccent">#a3ccf4</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorBackground">#FBFBFB</color>
+    <color name="colorTextGrey">#A8A8A8</color>
+    <color name="colorBackgroundGrey">#F2F3F4</color>
+    <color name="colorBackgroundGrey2">#E6E6E6</color>
+    <color name="colorHistoryListBackground">#ECECEC</color>
+    <color name="colorHistoryListBackgroundText">#979797</color>
+    <color name="colorHistoryListBackgroundDesc">#AAAAAA</color>
+    <color name="colorGoogleGreen">#008744</color>
+    <color name="colorGoogleBlue">#0057e7</color>
+    <color name="colorGoogleRed">#d62d20</color>
+    <color name="colorGoogleYellow">#ffa700</color>
+    <color name="colorRedSignOut">#d62d20</color>
+    <color name="colorDarkerGrey">#aaaaaa</color>
+</resources>

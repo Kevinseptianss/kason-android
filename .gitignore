@@ -1,0 +1,70 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Android Studio
+.idea/
+*.ipr
+*.iws
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# APKs and AABs
+*.apk
+*.ap_*
+*.aab
+
+# Keystore files
+*.jks
+*.keystore
+
+# Proguard
+proguard-rules.pro
+
+# Log files
+*.log
+
+# Generated files
+app/build/
+app/release/
+app/libs/
+app/debug/
+release/
+
+# NDK build folders
+obj/
+
+# Test output
+*.test
+
+# Lint/intermediates
+app/build/intermediates/
+app/build/outputs/
+
+# Sample data
+app/sampledata/
+
+# Reports
+app/build/reports/
+
+# Temporary files
+app/build/tmp/
+
+# Android generated folders
+app/build/generated/
+
+# OS-specific
+Thumbs.db

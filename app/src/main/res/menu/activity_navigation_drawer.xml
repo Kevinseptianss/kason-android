@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_cashier"
+            android:icon="@drawable/ic_cashier"
+            android:title="Cashier" />
+        <item
+            android:id="@+id/nav_history"
+            android:icon="@drawable/ic_history"
+            android:title="History" />
+        <item
+            android:id="@+id/nav_items"
+            android:icon="@drawable/ic_items_white"
+            android:title="Items" />
+        <item
+            android:id="@+id/nav_savelist"
+            android:icon="@drawable/ic_save"
+            android:title="Saved List" />
+        <item
+            android:id="@+id/nav_setting"
+            android:icon="@drawable/ic_settings"
+            android:title="Setting" />
+    </group>
+
+</menu>

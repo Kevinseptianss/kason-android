@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.kason.pos">
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true"
+        tools:ignore="GoogleAppIndexingWarning"
+        tools:targetApi="m">
+        <activity android:name=".signup.SignupSuccess"></activity>
+        <activity android:name=".admin.details.ExpenseViewActivity" />
+        <activity android:name=".admin.details.ExpensesAddActivity" />
+        <activity android:name=".admin.details.ExpensesActivity" />
+        <activity android:name=".admin.details.SalesListActivity" />
+        <activity android:name=".admin.details.NetProfitActivity" />
+        <activity android:name=".cashier.phone.activity.KASONPayActivity" />
+        <activity android:name=".signup.EmailOtpActivity" />
+        <activity android:name=".signup.SignupActivity" />
+        <activity android:name=".cashier.phone.activity.SavelistAddItems" />
+        <activity android:name=".cashier.phone.activity.SavelistDetails" />
+        <activity android:name=".cashier.phone.activity.SaveAddNewCustomer" />
+        <activity android:name=".cashier.phone.activity.SavedAddNewItems" />
+        <activity android:name=".cashier.phone.activity.SavedAddNew" />
+
+        <service android:name=".ServiceActivity" />
+
+        <activity android:name=".admin.activiy.InventoryTrackingActivity" />
+        <activity android:name=".admin.activiy.InventoryPurchaseDelete" />
+        <activity android:name=".admin.activiy.InventoryPurchaseEditActivity" />
+        <activity android:name=".admin.activiy.InventoryPurchaseViewImageActivity" />
+        <activity android:name=".admin.activiy.InventoryPurchaseViewActivity" />
+        <activity android:name=".admin.activiy.InventoryPurchaseAddItemListActivity" />
+        <activity android:name=".admin.activiy.InventoryPurchaseAddItemActivity" />
+        <activity android:name=".admin.activiy.InventoryPurchaseActivity" />
+        <activity android:name=".admin.activiy.InventoryListActivity" />
+        <activity android:name=".admin.activiy.StaffsListActivity" />
+        <activity android:name=".setup.SetupActivityTablet" />
+        <activity android:name=".setup.SetupSelectDevice" />
+        <activity android:name=".setup.SetupActivityPhone" />
+        <activity android:name=".admin.DashboardEditUser" />
+        <activity android:name=".admin.DashboardAddNewUser" />
+        <activity android:name=".cashier.phone.activity.BarcodeScanner" />
+        <activity android:name=".cashier.phone.activity.ItemEditActivity" />
+        <activity android:name=".cashier.phone.activity.ItemsAddNewActivity" />
+        <activity android:name=".admin.DashboardActivity" />
+        <activity android:name=".cashier.phone.activity.PINActivity" />
+        <activity android:name=".cashier.phone.activity.HistoryDetailsActivity" />
+        <activity android:name=".cashier.phone.activity.PaymentSuccessActivity" />
+        <activity android:name=".cashier.phone.activity.PaymentOptionActivity" />
+        <activity android:name=".cashier.phone.activity.EditItemActivity" />
+        <activity android:name=".cashier.phone.activity.BasketActivity" />
+        <activity
+            android:name=".cashier.NavigationActivity"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:windowSoftInputMode="adjustPan|adjustResize" />
+        <activity android:name=".login.LoginActivity" />
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

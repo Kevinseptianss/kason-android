@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KASON POS</string>
+    <string name="email">Surel / Nama Pengguna</string>
+    <string name="password" translatable="false">Kata Sandi</string>
+    <string name="login">Masuk</string>
+    <string name="signup">Tidak punya akun? Daftar di sini</string>
+    <string name="language">Indonesia</string>
+</resources>

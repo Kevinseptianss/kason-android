@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tvDateSL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="1 January 2020"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvItemNameSL"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:inputType="textMultiLine"
+        android:text="Item Name"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/tvPriceSL"
+        app:layout_constraintStart_toStartOf="@+id/tvDateSL"
+        app:layout_constraintTop_toBottomOf="@+id/tvDateSL" />
+
+    <TextView
+        android:id="@+id/tvPriceSL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:text="Rp 0"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvItemNameSL" />
+
+    <TextView
+        android:id="@+id/tvTotalSL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="+ Rp 0"
+        android:textColor="@color/colorGoogleGreen"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/tvPriceSL"
+        app:layout_constraintTop_toBottomOf="@+id/tvDiscTotalSL" />
+
+    <TextView
+        android:id="@+id/tvDiscTotalSL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="- Rp 0"
+        android:textColor="@color/colorGoogleRed"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="@+id/tvPriceSL"
+        app:layout_constraintTop_toBottomOf="@+id/tvItemNameSL" />
+
+    <TextView
+        android:id="@+id/textView72"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Profit/Loss"
+        app:layout_constraintStart_toStartOf="@+id/tvItemNameSL"
+        app:layout_constraintTop_toTopOf="@+id/tvTotalSL" />
+
+    <TextView
+        android:id="@+id/tvDiscSL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Purchase Price"
+        app:layout_constraintStart_toStartOf="@+id/tvItemNameSL"
+        app:layout_constraintTop_toBottomOf="@+id/tvItemNameSL" />
+</androidx.constraintlayout.widget.ConstraintLayout>

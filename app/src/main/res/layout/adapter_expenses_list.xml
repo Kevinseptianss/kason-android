@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvDateEX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="01 January 2000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvNameEX"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:inputType="textMultiLine"
+        android:text="Expense Name"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/tvPriceEX"
+        app:layout_constraintStart_toStartOf="@+id/tvDateEX"
+        app:layout_constraintTop_toBottomOf="@+id/tvDateEX" />
+
+    <TextView
+        android:id="@+id/tvPriceEX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:text="-Rp 0"
+        android:textColor="@color/colorGoogleRed"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvNameEX" />
+
+    <TextView
+        android:id="@+id/tvNoteEX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notes here"
+        app:layout_constraintStart_toStartOf="@+id/tvNameEX"
+        app:layout_constraintTop_toBottomOf="@+id/tvNameEX" />
+
+    <TextView
+        android:id="@+id/tvStatusEX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="(Status)"
+        android:textColor="@color/colorGoogleGreen"
+        app:layout_constraintStart_toEndOf="@+id/tvDateEX"
+        app:layout_constraintTop_toTopOf="@+id/tvDateEX" />
+</androidx.constraintlayout.widget.ConstraintLayout>

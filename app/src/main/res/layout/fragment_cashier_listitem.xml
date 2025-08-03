@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorWhite"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal">
+
+        <SearchView
+            android:id="@+id/svSearch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.90"
+            android:background="@color/colorBackground"
+            android:focusableInTouchMode="false"
+            android:iconifiedByDefault="false"
+            android:queryBackground="@color/colorBackground"
+            android:queryHint="Search" />
+
+        <ImageView
+            android:id="@+id/btnBarcode"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@color/colorBackground"
+            android:padding="5dp"
+            app:srcCompat="@drawable/ic_barcode"
+            tools:srcCompat="@drawable/ic_barcode" />
+    </LinearLayout>
+
+    <Spinner
+        android:id="@+id/spCategoryListItems"
+        android:layout_width="match_parent"
+        android:layout_height="50dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/srlItemList"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ListView
+                android:id="@+id/lvListItemTab"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="10dp"
+                android:background="@color/colorBackground" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    </LinearLayout>
+
+</LinearLayout>
